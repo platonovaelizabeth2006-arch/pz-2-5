@@ -1,0 +1,21 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-view-and-function
+      author: runstore
+      changes:
+        - createView:
+            viewName: discounted_gear
+            replaceIfExists: true
+            selectQuery: >
+              SELECT id, title, brand, category, price, preview_image_url
+              FROM running_gear
+              WHERE price < 2500.00
+        - sql:
+            splitStatements: false
+            sql: |
+              CREATE OR REPLACE FUNCTION count_gear_by_category(p_category TEXT)
+              RETURNS BIGINT
+              LANGUAGE SQL
+              AS $$
+                SELECT COUNT(*) FROM running_gear WHERE LOWER(category) = LOWER(p_category);
+              $$;

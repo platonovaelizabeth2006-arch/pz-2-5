@@ -1,0 +1,127 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-seed-more-gear
+      author: runstore
+      changes:
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: title, value: "Polar H10" }
+              - column: { name: brand, value: "Polar" }
+              - column: { name: category, value: "Датчики пульсу" }
+              - column: { name: price, valueNumeric: 4190.00 }
+              - column: { name: description, value: "Нагрудний датчик пульсу з високою точністю під час спринтів 100-400 м." }
+              - column: { name: preview_image_url, value: "/images/polar-h10.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: title, value: "Hoka Clifton 9" }
+              - column: { name: brand, value: "Hoka" }
+              - column: { name: category, value: "Бігові кросівки" }
+              - column: { name: price, valueNumeric: 6490.00 }
+              - column: { name: description, value: "Щоденні тренувальні кросівки зі зниженою вагою." }
+              - column: { name: preview_image_url, value: "/images/hoka-clifton9.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: title, value: "Saucony Endorphin Speed 4" }
+              - column: { name: brand, value: "Saucony" }
+              - column: { name: category, value: "Бігові кросівки" }
+              - column: { name: price, valueNumeric: 7890.00 }
+              - column: { name: description, value: "Темпові кросівки з нейлоновою пластиною для змагань на 1-3 км." }
+              - column: { name: preview_image_url, value: "/images/saucony-speed4.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: title, value: "Adidas Adizero Boston 12" }
+              - column: { name: brand, value: "Adidas" }
+              - column: { name: category, value: "Бігові кросівки" }
+              - column: { name: price, valueNumeric: 6990.00 }
+              - column: { name: description, value: "Кросівки зі стрижнями ENERGYRODS для швидкісних інтервалів." }
+              - column: { name: preview_image_url, value: "/images/boston12.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: title, value: "Coros Pace 3" }
+              - column: { name: brand, value: "Coros" }
+              - column: { name: category, value: "GPS-годинники" }
+              - column: { name: price, valueNumeric: 9990.00 }
+              - column: { name: description, value: "Ультралегкий мультиспортивний годинник вагою 30 г." }
+              - column: { name: preview_image_url, value: "/images/coros-pace3.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: title, value: "Garmin Forerunner 265" }
+              - column: { name: brand, value: "Garmin" }
+              - column: { name: category, value: "GPS-годинники" }
+              - column: { name: price, valueNumeric: 18990.00 }
+              - column: { name: description, value: "GPS-годинник з AMOLED-екраном та оцінкою готовності до тренування." }
+              - column: { name: preview_image_url, value: "/images/forerunner265.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 11 }
+              - column: { name: title, value: "ASICS Ventilate Shorts" }
+              - column: { name: brand, value: "ASICS" }
+              - column: { name: category, value: "Біговий одяг" }
+              - column: { name: price, valueNumeric: 1690.00 }
+              - column: { name: description, value: "Легкі шорти з вентиляційними вставками для стадіону." }
+              - column: { name: preview_image_url, value: "/images/asics-shorts.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 12 }
+              - column: { name: title, value: "Craft Core Gain Midlayer" }
+              - column: { name: brand, value: "Craft" }
+              - column: { name: category, value: "Біговий одяг" }
+              - column: { name: price, valueNumeric: 2190.00 }
+              - column: { name: description, value: "Біговий лонгслів на блискавці для прохолодної погоди." }
+              - column: { name: preview_image_url, value: "/images/craft-midlayer.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 13 }
+              - column: { name: title, value: "Injinji Run Lightweight Socks" }
+              - column: { name: brand, value: "Injinji" }
+              - column: { name: category, value: "Аксесуари" }
+              - column: { name: price, valueNumeric: 790.00 }
+              - column: { name: description, value: "Анатомічні бігові шкарпетки проти натирань." }
+              - column: { name: preview_image_url, value: "/images/injinji-socks.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 14 }
+              - column: { name: title, value: "Buff Pack Run Cap" }
+              - column: { name: brand, value: "Buff" }
+              - column: { name: category, value: "Аксесуари" }
+              - column: { name: price, valueNumeric: 1190.00 }
+              - column: { name: description, value: "Ультралегка складна бігова кепка із захистом від сонця." }
+              - column: { name: preview_image_url, value: "/images/buff-cap.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 15 }
+              - column: { name: title, value: "Salomon Soft Flask 500ml" }
+              - column: { name: brand, value: "Salomon" }
+              - column: { name: category, value: "Аксесуари" }
+              - column: { name: price, valueNumeric: 950.00 }
+              - column: { name: description, value: "М'яка фляга для води або ізотоніка на довгі дистанції." }
+              - column: { name: preview_image_url, value: "/images/soft-flask.jpg" }
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 16 }
+              - column: { name: title, value: "Garmin HRM-Pro Plus" }
+              - column: { name: brand, value: "Garmin" }
+              - column: { name: category, value: "Датчики пульсу" }
+              - column: { name: price, valueNumeric: 5790.00 }
+              - column: { name: description, value: "Нагрудний пульсометр із метриками динаміки бігу." }
+              - column: { name: preview_image_url, value: "/images/hrm-pro.jpg" }
+        - sql:
+            sql: ALTER TABLE running_gear ALTER COLUMN id RESTART WITH 17;

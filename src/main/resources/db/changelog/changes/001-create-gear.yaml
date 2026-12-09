@@ -1,0 +1,94 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-gear
+      author: runstore
+      changes:
+        - createTable:
+            tableName: running_gear
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: title
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: brand
+                  type: varchar(255)
+              - column:
+                  name: category
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: price
+                  type: numeric(10, 2)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: description
+                  type: varchar(2000)
+              - column:
+                  name: preview_image_url
+                  type: varchar(255)
+
+        - createTable:
+            tableName: gear_gallery_images
+            columns:
+              - column:
+                  name: gear_id
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: fk_gear_gallery_gear
+                    references: running_gear(id)
+                    deleteCascade: true
+              - column:
+                  name: position
+                  type: int
+                  constraints:
+                    nullable: false
+              - column:
+                  name: image_url
+                  type: varchar(255)
+        - addPrimaryKey:
+            tableName: gear_gallery_images
+            columnNames: gear_id, position
+            constraintName: pk_gear_gallery_images
+
+        - createTable:
+            tableName: gear_specifications
+            columns:
+              - column:
+                  name: gear_id
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: fk_gear_specs_gear
+                    references: running_gear(id)
+                    deleteCascade: true
+              - column:
+                  name: position
+                  type: int
+                  constraints:
+                    nullable: false
+              - column:
+                  name: spec_title
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: spec_value
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+        - addPrimaryKey:
+            tableName: gear_specifications
+            columnNames: gear_id, position
+            constraintName: pk_gear_specifications

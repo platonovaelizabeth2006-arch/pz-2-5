@@ -1,0 +1,77 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-gear
+      author: runstore
+      changes:
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: title, value: "Garmin Forerunner 55" }
+              - column: { name: brand, value: "Garmin" }
+              - column: { name: category, value: "GPS-годинники" }
+              - column: { name: price, valueNumeric: 8499.00 }
+              - column: { name: description, value: "Легкий біговий GPS-годинник для контролю темпу на стадіоні та у парку." }
+              - column: { name: preview_image_url, value: "/images/forerunner55.jpg" }
+        - insert:
+            tableName: gear_gallery_images
+            columns:
+              - column: { name: gear_id, valueNumeric: 1 }
+              - column: { name: position, valueNumeric: 0 }
+              - column: { name: image_url, value: "/images/forerunner55.jpg" }
+        - insert:
+            tableName: gear_specifications
+            columns:
+              - column: { name: gear_id, valueNumeric: 1 }
+              - column: { name: position, valueNumeric: 0 }
+              - column: { name: spec_title, value: "Вага" }
+              - column: { name: spec_value, value: "37 г" }
+
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: title, value: "ASICS Novablast 4" }
+              - column: { name: brand, value: "ASICS" }
+              - column: { name: category, value: "Бігові кросівки" }
+              - column: { name: price, valueNumeric: 6290.00 }
+              - column: { name: description, value: "Кросівки з м'якою амортизацією FF BLAST PLUS ECO для темпових пробіжок." }
+              - column: { name: preview_image_url, value: "/images/novablast4.jpg" }
+        - insert:
+            tableName: gear_gallery_images
+            columns:
+              - column: { name: gear_id, valueNumeric: 2 }
+              - column: { name: position, valueNumeric: 0 }
+              - column: { name: image_url, value: "/images/novablast4.jpg" }
+        - insert:
+            tableName: gear_specifications
+            columns:
+              - column: { name: gear_id, valueNumeric: 2 }
+              - column: { name: position, valueNumeric: 0 }
+              - column: { name: spec_title, value: "Drop" }
+              - column: { name: spec_value, value: "8 мм" }
+
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: title, value: "Nike Dri-FIT Miler" }
+              - column: { name: brand, value: "Nike" }
+              - column: { name: category, value: "Біговий одяг" }
+              - column: { name: price, valueNumeric: 1490.00 }
+              - column: { name: description, value: "Легка бігова футболка зі світловідбивними елементами." }
+              - column: { name: preview_image_url, value: "/images/nike-miler.jpg" }
+
+        - insert:
+            tableName: running_gear
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: title, value: "Salomon Pulse Belt" }
+              - column: { name: brand, value: "Salomon" }
+              - column: { name: category, value: "Аксесуари" }
+              - column: { name: price, valueNumeric: 1350.00 }
+              - column: { name: description, value: "Еластичний біговий пояс для ключів, гелів та стартового номера." }
+              - column: { name: preview_image_url, value: "/images/salomon-belt.jpg" }
+
+        - sql:
+            sql: ALTER TABLE running_gear ALTER COLUMN id RESTART WITH 5;

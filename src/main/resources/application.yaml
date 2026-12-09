@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: runstore
+  datasource:
+    url: jdbc:postgresql://localhost:5432/runstore
+    username: runstore
+    password: runstore
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+
+server:
+  port: 8080
